@@ -1,0 +1,64 @@
+---
+layout: default
+title: "BBIM: The Building Bridges Innovation Methodology"
+---
+
+*To the Frontiers of Human Innovation – and Beyond!*
+
+**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research
+
+## Research question
+
+**Can structured cross-domain exploration uncover ideas, mechanisms and possibilities that conventional thinking overlooks?**
+
+BBIM is a systematic methodology for finding demonstrated solutions in other disciplines, recognising structural and causal similarities, abstracting their principles, assessing transferability and adapting them to new problems. It applies to philosophy, engineering, science, art, design, business and other domains.
+
+The method rests on one distinction: evidence that a mechanism works in its source domain is separate from evidence that it works after transfer. BBIM treats an analogy as a lead to investigate, and requires the second kind of evidence to be established on its own terms. AI can support the search and synthesis; it is not a prerequisite. Critical judgement and domain-appropriate validation remain essential.
+
+BBIM is not limited to finding new solutions to existing problems. Cross-domain exploration can also expose hidden assumptions, reveal previously unrecognised opportunities, change the formulation of a problem and open entirely new directions of inquiry. The destination of an innovation journey need not be the one originally envisaged.
+
+This repository contains two prompt formulations of the method, a record of its methodological evolution, a catalogue of historical examples, and two exploratory engineering case studies comprising four completed conceptual BBIM cycles and 90 pages of research documentation. It is intended for public scrutiny, replication and research collaboration.
+
+## Case studies
+
+**AEROSHARD — The upside-down skyscraper**
+
+Can an apparently unstable building shape exploit the wind acting upon it to improve its stability?
+
+The investigation opens a broader question: can structures use the very environmental forces that disturb them to help regulate their response?
+
+*Original BBIM · Two completed conceptual cycles · 49-page research record · Engineering validation outstanding*
+
+[Explore the case study]({{ site.github.repository_url }}/blob/main/case-studies/UPSIDE-DOWN-SKYSCRAPER.md).
+
+**Space Elevator — Useful before reaching Earth**
+
+Does a space elevator need to reach Earth's surface before becoming useful?
+
+Starting with bidirectional construction from a geostationary station, the investigation develops a concept for progressively expanding orbital infrastructure, with separate arrival, servicing and departure terminals.
+
+Drawing on bridge construction, figure skating, railways, electricity grids and financial clearing, it explores how cargo movements could become part of the infrastructure's physical control system.
+
+*BBIM MVP · Two completed conceptual cycles · 41-page research record · Engineering validation outstanding*
+
+[Explore the case study]({{ site.github.repository_url }}/blob/main/case-studies/SPACE-ELEVATOR.md).
+
+- [AEROSHARD complete research record (49-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_Inverted_Shard_AEROSHARD_Research_Record.pdf)
+- [Space Elevator complete research record (41-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_SpaceElevator_Research_Record.pdf)
+
+## Explore BBIM
+
+- [Repository and README]({{ site.github.repository_url }})
+- [Original BBIM]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Original.md)
+- [BBIM MVP]({{ site.github.repository_url }}/blob/main/methodology/BBIM-MVP.md)
+- [Methodological evolution]({{ site.github.repository_url }}/blob/main/METHODOLOGICAL-EVOLUTION.md)
+- [The book]({{ site.github.repository_url }}/blob/main/BOOK.md)
+- [Historical examples]({{ site.github.repository_url }}/blob/main/HISTORICAL-EXAMPLES.md)
+- [Research proposition]({{ site.github.repository_url }}/blob/main/RESEARCH-PROPOSITION.md)
+- [Licensing]({{ site.github.repository_url }}/blob/main/LICENSE.md) and [citation]({{ site.github.repository_url }}/blob/main/CITATION.cff)
+
+Both studies are conceptual and analytical; engineering validation and controlled comparison of BBIM against other methods remain outstanding. BBIM Full is retained privately pending a licensing decision.
+
+## Collaboration
+
+Feedback, counterexamples and independent replications are welcome. [Open an issue]({{ site.github.repository_url }}/issues) or contact nexologicalpress@gmail.com.

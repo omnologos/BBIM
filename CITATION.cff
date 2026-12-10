@@ -1,0 +1,16 @@
+# Citation metadata for the public prompt release, not the book.
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "BBIM: The Building Bridges Innovation Methodology"
+authors:
+  - family-names: Morabito
+    given-names: Maurizio
+version: "0.1.0"
+type: software
+abstract: "Original and MVP prompt formulations of an eight-phase cross-domain innovation methodology, with exploratory research documentation."
+keywords:
+  - cross-domain innovation
+  - AI-assisted research
+  - interdisciplinary innovation
+  - scientific discovery
+  - mechanism transfer
