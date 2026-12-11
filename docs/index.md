@@ -62,3 +62,22 @@ Both studies are conceptual and analytical; engineering validation and controlle
 ## Collaboration
 
 Feedback, counterexamples and independent replications are welcome. [Open an issue]({{ site.github.repository_url }}/issues) or contact nexologicalpress@gmail.com.
+
+## Buy the books
+
+### English edition
+
+*BBIM: The Building Bridges Innovation Methodology*
+
+ISBN-13: 978-1919388236
+
+- [Amazon UK](https://www.amazon.co.uk/dp/1919388230)
+- [Amazon USA](https://www.amazon.com/dp/1919388230)
+
+### Italian edition
+
+*I Pontefici dell'Innovazione*
+
+ISBN-13: 978-1919388229
+
+- [Amazon Italia — Edizione italiana](https://www.amazon.it/dp/1919388222)
