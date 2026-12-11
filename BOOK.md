@@ -13,7 +13,7 @@ ISBN-13: 978-1919388236
 - [Amazon UK](https://www.amazon.co.uk/dp/1919388230)
 - [Amazon USA](https://www.amazon.com/dp/1919388230)
 
-### Italian edition — Pontefici dell'Innovazione
+### Italian edition — Pontefici dell’Innovazione
 
 ISBN-10: 1919388222  
 ISBN-13: 978-1919388229

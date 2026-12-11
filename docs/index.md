@@ -76,8 +76,14 @@ ISBN-13: 978-1919388236
 
 ### Italian edition
 
-*I Pontefici dell'Innovazione*
+*Pontefici dell’Innovazione*
 
 ISBN-13: 978-1919388229
 
 - [Amazon Italia — Edizione italiana](https://www.amazon.it/dp/1919388222)
+
+---
+
+<footer style="text-align: center; font-size: 0.85em; opacity: 0.75;">
+Last updated: {{ site.time | date: "%d %B %Y, %H:%M %z" }}
+</footer>
