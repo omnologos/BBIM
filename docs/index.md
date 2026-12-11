@@ -5,7 +5,7 @@ title: "BBIM: The Building Bridges Innovation Methodology"
 
 *To the Frontiers of Human Innovation – and Beyond!*
 
-**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research
+**Maurizio Morabito** · [ORCID 0009-0004-5497-6858][1] · Independent research
 
 ## Research question
 
@@ -43,8 +43,8 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 [Explore the case study]({{ site.github.repository_url }}/blob/main/case-studies/SPACE-ELEVATOR.md).
 
-- [AEROSHARD complete research record (49-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_Inverted_Shard_AEROSHARD_Research_Record.pdf)
-- [Space Elevator complete research record (41-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_SpaceElevator_Research_Record.pdf)
+- [AEROSHARD complete research record (49-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM\_Inverted\_Shard\_AEROSHARD\_Research\_Record.pdf)
+- [Space Elevator complete research record (41-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM\_SpaceElevator\_Research\_Record.pdf)
 
 ## Explore BBIM
 
@@ -71,8 +71,8 @@ Feedback, counterexamples and independent replications are welcome. [Open an iss
 
 ISBN-13: 978-1919388236
 
-- [Amazon UK](https://www.amazon.co.uk/dp/1919388230)
-- [Amazon USA](https://www.amazon.com/dp/1919388230)
+- [Amazon UK][2]
+- [Amazon USA][3]
 
 ### Italian edition
 
@@ -80,10 +80,15 @@ ISBN-13: 978-1919388236
 
 ISBN-13: 978-1919388229
 
-- [Amazon Italia — Edizione italiana](https://www.amazon.it/dp/1919388222)
+- [Amazon Italia — Edizione italiana][4]
 
 ---
 
 <footer style="text-align: center; font-size: 0.85em; opacity: 0.75;">
-Last updated: {{ site.time | date: "%d %B %Y, %H:%M %z" }}
+Last updated: {{ site.time | date: "%B %d, %Y, %H:%M" }}GMT
 </footer>
+
+[1]:	https://orcid.org/0009-0004-5497-6858
+[2]:	https://www.amazon.co.uk/dp/1919388230
+[3]:	https://www.amazon.com/dp/1919388230
+[4]:	https://www.amazon.it/dp/1919388222
