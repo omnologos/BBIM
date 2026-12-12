@@ -86,7 +86,7 @@ ISBN-13: 978-1919388229
 
 [NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) · [Repository](https://github.com/omnologos/NSOS)
 
-An independent research project on semantic compilation, provenance and manuscript analysis.
+An independent research project: a structured, multi-phase prompt methodology for semantic compilation of literary manuscripts, developed and tested predominantly using Anthropic's Claude.
 
 ---
 
