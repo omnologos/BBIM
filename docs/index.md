@@ -82,6 +82,12 @@ ISBN-13: 978-1919388229
 
 - [Amazon Italia — Edizione italiana][4]
 
+## Related research
+
+[NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) · [Repository](https://github.com/omnologos/NSOS)
+
+An independent research project on semantic compilation, provenance and manuscript analysis.
+
 ---
 
 <footer style="text-align: center; font-size: 0.85em; opacity: 0.75;">
