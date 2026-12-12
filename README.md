@@ -121,3 +121,7 @@ See [LICENSE.md](LICENSE.md) for the applicable terms. No blanket repository-wid
 Feedback, counterexamples, comparisons with other methods and independent replications are welcome. Open an [issue](https://github.com/omnologos/BBIM/issues), or write to nexologicalpress@gmail.com.
 
 The question behind this work is whether structured cross-domain exploration can uncover what conventional thinking overlooks, and so extend the practical reach of human innovation.
+
+## Related research
+
+[NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) is an independent companion research project: a compiler specification for turning literary manuscripts into queryable, versioned, auditable semantic systems. [GitHub repository](https://github.com/omnologos/NSOS).
