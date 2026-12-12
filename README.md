@@ -124,4 +124,4 @@ The question behind this work is whether structured cross-domain exploration can
 
 ## Related research
 
-[NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) is an independent companion research project: a compiler specification for turning literary manuscripts into queryable, versioned, auditable semantic systems. [GitHub repository](https://github.com/omnologos/NSOS).
+[NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) is an independent companion research project: a structured, multi-phase prompt methodology for semantic compilation of literary manuscripts, developed and tested predominantly using Anthropic's Claude. [GitHub repository](https://github.com/omnologos/NSOS).
