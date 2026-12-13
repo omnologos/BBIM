@@ -14,4 +14,10 @@ This comparison describes observable changes between the original and supplied M
 
 MVP retains the eight-phase architecture; it is not merely an abbreviated prompt. Its intended role is to maintain essential methodological substance while limiting administrative overhead. Neither superiority nor minimum sufficient length has been experimentally established.
 
-BBIM Full is withheld pending a licence decision. The public version history starts with this release; no artificial historical Git commits are created.
+## Version 1.0.0
+
+Both public formulations now carry version 1.0.0. The Original retains its original structure with the book's official BRIDGE-Innovation criteria restored: Background, Resources, Integration, Demand, Gaps and Environment. The MVP adopts the compact revision with explicit source inspection and evidence tagging, pre-scan hypotheses, chronological phase-boundary reflection, continuation checkpoints and candidate new commissions. A universal output contract replaces repeated deliverable checklists.
+
+Historical case studies document earlier formulations and have not been retrospectively rewritten.
+
+BBIM Full is withheld pending a licence decision. The public version history is preserved in Git.

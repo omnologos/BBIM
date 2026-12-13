@@ -2,7 +2,7 @@
 
 *To the Frontiers of Human Innovation – and Beyond!*
 
-**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research · Initial public release, December 2026
+**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research · Public prompt version 1.0.0 · December 2026
 
 ---
 
@@ -22,8 +22,8 @@ This repository contains two prompt formulations of the method, a record of its 
 
 | Resource | Purpose |
 | --- | --- |
-| [Original BBIM](methodology/BBIM-Original.md) | The full eight-phase operational prompt |
-| [BBIM MVP](methodology/BBIM-MVP.md) | A compact, research-oriented formulation with explicit evidence and transfer controls |
+| [Original BBIM v1.0.0](methodology/BBIM-Original.md) | The full eight-phase operational prompt |
+| [BBIM MVP v1.0.0](methodology/BBIM-MVP.md) | A compact, research-oriented formulation with explicit evidence and transfer controls |
 | [Methodological evolution](METHODOLOGICAL-EVOLUTION.md) | How the method changed between the formulations in this repository |
 | [The book](BOOK.md) | *BBIM: The Building Bridges Innovation Methodology: A Cross-Domain System for Delivering Breakthrough Results* |
 | [Historical examples](HISTORICAL-EXAMPLES.md) | 24 numbered entries and six unnamed cases of cross-domain transfer, drawn from the book |
@@ -74,7 +74,7 @@ The prompts can also be followed manually, without AI.
 2. **Scanning** — explore immediate, adjacent and distant domains.
 3. **Recognition** — identify causal bridges and the disanalogies that matter.
 4. **Abstraction** — extract principles, limits and dependencies.
-5. **Evaluation** — assess transferability with BRIDGE-I (Basic compatibility, Resources, Implementation feasibility, Demand validation, Gaps, Environmental factors).
+5. **Evaluation** — assess transferability with the BRIDGE-Innovation framework (BRIDGE-I: Background, Resources, Integration, Demand, Gaps, Environment). Developed specifically for the book, it systematically evaluates cross-domain innovation opportunities.
 6. **Adaptation** — construct alternative architectures and tests that discriminate between them.
 7. **Implementation** — plan validation, with explicit outcomes and decision points.
 8. **Reflect & Reframe** — examine successes, failures, blind spots and unexpected discoveries. Explore minimal, lateral and vertical reframings of the original problem, opening further innovation cycles where warranted.

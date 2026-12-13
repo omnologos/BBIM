@@ -48,9 +48,13 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 ## Explore BBIM
 
+**Public prompt version: 1.0.0 (Original and MVP).**
+
+The BRIDGE-Innovation framework (BRIDGE-I) is a systematic approach to evaluating cross-domain innovation opportunities developed specifically for the book. Its six criteria are Background, Resources, Integration, Demand, Gaps and Environment.
+
 - [Repository and README]({{ site.github.repository_url }})
-- [Original BBIM]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Original.md)
-- [BBIM MVP]({{ site.github.repository_url }}/blob/main/methodology/BBIM-MVP.md)
+- [Original BBIM v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Original.md)
+- [BBIM MVP v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-MVP.md)
 - [Methodological evolution]({{ site.github.repository_url }}/blob/main/METHODOLOGICAL-EVOLUTION.md)
 - [The book]({{ site.github.repository_url }}/blob/main/BOOK.md)
 - [Historical examples]({{ site.github.repository_url }}/blob/main/HISTORICAL-EXAMPLES.md)
