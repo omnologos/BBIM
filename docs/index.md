@@ -50,6 +50,8 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 **Public prompt version: 1.0.0 (Original and MVP).**
 
+[Zenodo archive — DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). The archive contains the two public prompt formulations, not the case studies or book.
+
 The BRIDGE-Innovation framework (BRIDGE-I) is a systematic approach to evaluating cross-domain innovation opportunities developed specifically for the book. Its six criteria are Background, Resources, Integration, Demand, Gaps and Environment.
 
 - [Repository and README]({{ site.github.repository_url }})
