@@ -102,7 +102,9 @@ Outstanding: independent engineering validation of either case study, and contro
 
 ## Citation
 
-Cite this repository using [CITATION.cff](CITATION.cff) (GitHub's **Cite this repository** button generates APA and BibTeX). For the underlying book, see [BOOK.md](BOOK.md).
+The Original BBIM and BBIM MVP public prompts (v1.0.0) are archived on Zenodo: [DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). This DOI identifies the two prompt formulations, not the entire repository, the research case studies or the book.
+
+Cite the public prompt release using [CITATION.cff](CITATION.cff) (GitHub's **Cite this repository** button generates APA and BibTeX). For the underlying book, see [BOOK.md](BOOK.md).
 
 ## Licence
 
