@@ -5,9 +5,13 @@ title: "BBIM: The Building Bridges Innovation Methodology"
 authors:
   - family-names: Morabito
     given-names: Maurizio
+    orcid: "https://orcid.org/0009-0004-5497-6858"
 version: "1.0.0"
 type: software
-abstract: "Original and MVP prompt formulations of an eight-phase cross-domain innovation methodology, with exploratory research documentation."
+doi: "10.5281/zenodo.25425206"
+repository-code: "https://github.com/omnologos/BBIM"
+url: "https://omnologos.github.io/BBIM/"
+abstract: "Original and MVP prompt formulations of an eight-phase cross-domain innovation methodology."
 keywords:
   - cross-domain innovation
   - AI-assisted research
