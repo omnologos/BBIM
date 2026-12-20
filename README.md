@@ -127,3 +127,9 @@ The question behind this work is whether structured cross-domain exploration can
 ## Related research
 
 [NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) is an independent companion research project: a structured, multi-phase prompt methodology for semantic compilation of literary manuscripts, developed and tested predominantly using Anthropic's Claude. [GitHub repository](https://github.com/omnologos/NSOS).
+
+[ELGR — Epistemic-Lineage-Grounded Reasoning](https://omnologos.github.io/ELGR/) · [Repository](https://github.com/omnologos/ELGR) · [Preprint DOI](https://doi.org/10.5281/zenodo.25169424)
+
+A proposed framework for preserving the evidence and dependencies behind conclusions and reconsidering them when premises change.
+
+[Research portfolio](https://omnologos.github.io/)
