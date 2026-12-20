@@ -94,6 +94,13 @@ ISBN-13: 978-1919388229
 
 An independent research project: a structured, multi-phase prompt methodology for semantic compilation of literary manuscripts, developed and tested predominantly using Anthropic's Claude.
 
+
+[ELGR — Epistemic-Lineage-Grounded Reasoning](https://omnologos.github.io/ELGR/) · [Repository](https://github.com/omnologos/ELGR) · [Preprint DOI](https://doi.org/10.5281/zenodo.25169424)
+
+A proposed framework for preserving the evidence and dependencies behind conclusions and reconsidering them when premises change.
+
+[Research portfolio](https://omnologos.github.io/)
+
 ---
 
 <footer style="text-align: center; font-size: 0.85em; opacity: 0.75;">
