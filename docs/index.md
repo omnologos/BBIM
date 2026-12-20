@@ -43,8 +43,8 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 [Explore the case study]({{ site.github.repository_url }}/blob/main/case-studies/SPACE-ELEVATOR.md).
 
-- [AEROSHARD complete research record (49-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM\_Inverted\_Shard\_AEROSHARD\_Research\_Record.pdf)
-- [Space Elevator complete research record (41-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM\_SpaceElevator\_Research\_Record.pdf)
+- [AEROSHARD complete research record (49-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_Inverted_Shard_AEROSHARD_Research_Record.pdf)
+- [Space Elevator complete research record (41-page PDF)]({{ site.github.repository_url }}/blob/main/case-studies/BBIM_SpaceElevator_Research_Record.pdf)
 
 ## Explore BBIM
 
