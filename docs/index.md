@@ -3,6 +3,8 @@ layout: default
 title: "BBIM: The Building Bridges Innovation Methodology"
 ---
 
+[← Back to Omnologos homepage](https://omnologos.github.io/)
+
 *To the Frontiers of Human Innovation – and Beyond!*
 
 **Maurizio Morabito** · [ORCID 0009-0004-5497-6858][1] · Independent research
