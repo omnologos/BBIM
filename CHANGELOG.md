@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 — The Two-Way Frontier — 26 December 2026
+
+- Add experimental BBIM Capability (prompt v1.0.0): capability-first inquiry for discovering new things worth doing.
+- Connect problem-first and capability-first investigations through Scope and Reflect and Reframe.
+- Add exploratory propositions on AI reasoning, intellectual progression and recursive invention generation.
+- Distinguish present feasibility, research leverage, innovation potential and the value of newly discovered objectives.
+- Align Capability with the official BRIDGE-Innovation terminology and the relevant controls of MVP v1.0.0, including evidence tags, inspected-source provenance, pre-scan hypotheses, phase-boundary reflection and continuation checkpoints.
+- Update the README, website and research documentation; preserve the existing navigation and companion-project references.
+- Original and MVP remain byte-for-byte unchanged at prompt v1.0.0. Their citation metadata and Zenodo DOI remain unchanged and do not cover Capability. Historical case studies remain unchanged; Full remains private.
+- No completed capability-first case study, comparative validation or patentability assessment is claimed. BBIM Capability is released under CC BY 4.0.
+
 ## 1.0.0 — 13 December 2026
 
 - Version both public prompt formulations as 1.0.0.

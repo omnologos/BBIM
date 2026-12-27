@@ -23,4 +23,12 @@ A useful outcome could be positive, mixed or negative: identify which aspects of
 - When does the search benefit from structure, and when does structure narrow exploration?
 - How can evidence, hypotheses, corrections and failed transfers remain traceable across iterations?
 
+## Extensions to the research agenda — The Two-Way Frontier
+
+- [The Two-Way Frontier](TWO-WAY-FRONTIER.md): investigate what changes when inquiry begins with capabilities rather than predetermined problems, and how Scope and Reframe can generate new objectives and subsequent investigations.
+- [BBIM and AI reasoning](AI-REASONING.md): investigate observable reasoning, reflection, correction and cumulative intellectual progression, beginning with a proportionate documentary study of existing records.
+- [BBIM and recursive invention generation](INVENTION-GENERATION.md): investigate the potential for continuing streams of candidate inventions through problem-first and capability-first inquiry, with separate assessment of novelty, feasibility and value.
+
+The immediate independent-research contribution is to document consequential episodes in existing records, undertake a worked capability-first investigation when resources permit and present bounded questions for collaboration. The controlled experiment above is a possible institutional research programme, not a prerequisite for publication or a commitment to execute it. These extensions are proposed methods and hypotheses, not established comparative findings.
+
 This is an invitation to investigate and collaborate. It makes no claim of demonstrated comparative advantage, general scientific novelty or completed experimental validation.

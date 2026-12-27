@@ -19,7 +19,20 @@ The method rests on one distinction: evidence that a mechanism works in its sour
 
 BBIM is not limited to finding new solutions to existing problems. Cross-domain exploration can also expose hidden assumptions, reveal previously unrecognised opportunities, change the formulation of a problem and open entirely new directions of inquiry. The destination of an innovation journey need not be the one originally envisaged.
 
-This repository contains two prompt formulations of the method, a record of its methodological evolution, a catalogue of historical examples, and two exploratory engineering case studies comprising four completed conceptual BBIM cycles and 90 pages of research documentation. It is intended for public scrutiny, replication and research collaboration.
+This repository contains three prompt formulations of the method (including experimental Capability), a record of its methodological evolution, a catalogue of historical examples, and two exploratory engineering case studies comprising four completed conceptual BBIM cycles and 90 pages of research documentation. It is intended for public scrutiny, replication and research collaboration.
+
+## The Two-Way Frontier
+
+**What could we do that we have not yet considered doing?**
+
+What if an investigation started not with a problem, but with a capability? The Two-Way Frontier connects problem-first investigation with capability-first inquiry. Scope starts the investigation; Reflect and Reframe can generate new questions in either direction. An infeasible solution may still reveal a worthwhile direction of development.
+
+- [BBIM Capability v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Capability.md) — experimental capability-first prompt.
+- [The Two-Way Frontier]({{ site.github.repository_url }}/blob/main/TWO-WAY-FRONTIER.md) — conceptual framework.
+- [AI reasoning and intellectual progression]({{ site.github.repository_url }}/blob/main/AI-REASONING.md) — exploratory research proposition.
+- [Recursive invention generation]({{ site.github.repository_url }}/blob/main/INVENTION-GENERATION.md) — research and commercial hypothesis.
+
+The new formulation is intended for exploratory use. A worked capability-first research record and independent validation remain outstanding.
 
 ## Case studies
 
@@ -50,22 +63,23 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 ## Explore BBIM
 
-**Public prompt version: 1.0.0 (Original and MVP).**
+**Repository release: 1.1.0. Public prompt versions: Original, MVP and experimental Capability — 1.0.0 each.**
 
-[Zenodo archive — DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). The archive contains the two public prompt formulations, not the case studies or book.
+[Zenodo archive — DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). The archive contains the Original and MVP formulations only, not Capability, the case studies or the book.
 
 The BRIDGE-Innovation framework (BRIDGE-I) is a systematic approach to evaluating cross-domain innovation opportunities developed specifically for the book. Its six criteria are Background, Resources, Integration, Demand, Gaps and Environment.
 
 - [Repository and README]({{ site.github.repository_url }})
 - [Original BBIM v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Original.md)
 - [BBIM MVP v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-MVP.md)
+- [BBIM Capability v1.0.0]({{ site.github.repository_url }}/blob/main/methodology/BBIM-Capability.md)
 - [Methodological evolution]({{ site.github.repository_url }}/blob/main/METHODOLOGICAL-EVOLUTION.md)
 - [The book]({{ site.github.repository_url }}/blob/main/BOOK.md)
 - [Historical examples]({{ site.github.repository_url }}/blob/main/HISTORICAL-EXAMPLES.md)
 - [Research proposition]({{ site.github.repository_url }}/blob/main/RESEARCH-PROPOSITION.md)
 - [Licensing]({{ site.github.repository_url }}/blob/main/LICENSE.md) and [citation]({{ site.github.repository_url }}/blob/main/CITATION.cff)
 
-Both studies are conceptual and analytical; engineering validation and controlled comparison of BBIM against other methods remain outstanding. BBIM Full is retained privately pending a licensing decision.
+Both studies are conceptual and analytical; engineering validation and controlled comparison of BBIM against other methods remain outstanding. Neither validates the new capability-first formulation. BBIM Full is retained privately pending a licensing decision.
 
 ## Collaboration
 

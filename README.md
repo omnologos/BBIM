@@ -2,7 +2,7 @@
 
 *To the Frontiers of Human Innovation – and Beyond!*
 
-**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research · Public prompt version 1.0.0 · December 2026
+**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Independent research · Repository release 1.1.0 · December 2026
 
 ---
 
@@ -16,7 +16,17 @@ The method rests on one distinction: evidence that a mechanism works in its sour
 
 BBIM is not limited to finding new solutions to existing problems. Cross-domain exploration can also expose hidden assumptions, reveal previously unrecognised opportunities, change the formulation of a problem and open entirely new directions of inquiry. The destination of an innovation journey need not be the one originally envisaged.
 
-This repository contains two prompt formulations of the method, a record of its methodological evolution, a catalogue of historical examples, and two exploratory engineering case studies documenting four completed conceptual BBIM cycles and 90 pages of research documentation. It is intended for public scrutiny, replication and research collaboration.
+This repository contains three prompt formulations of the method (including experimental BBIM Capability), a record of its methodological evolution, a catalogue of historical examples, and two exploratory engineering case studies documenting four completed conceptual BBIM cycles and 90 pages of research documentation. It is intended for public scrutiny, replication and research collaboration.
+
+## The Two-Way Frontier
+
+**What could we do that we have not yet considered doing?**
+
+Problem-first BBIM starts with a problem and seeks the mechanisms and capabilities needed to address it. Capability-first BBIM starts with a capability or combination of capabilities and investigates what new activities, objectives, discoveries and inventions might be worth pursuing.
+
+BBIM starts with Scope and ends with Reflect and Reframe, allowing new sets of questions to be asked. Both directions can generate new Scopes in either direction. A proposed solution may be infeasible today and still reveal a valuable direction of development.
+
+[BBIM Capability](methodology/BBIM-Capability.md) is an experimental third public formulation. [The Two-Way Frontier](TWO-WAY-FRONTIER.md) connects the two directions. Two complementary research propositions investigate [AI reasoning and intellectual progression](AI-REASONING.md) and [recursive invention generation](INVENTION-GENERATION.md).
 
 ## Start here
 
@@ -24,6 +34,10 @@ This repository contains two prompt formulations of the method, a record of its 
 | --- | --- |
 | [Original BBIM v1.0.0](methodology/BBIM-Original.md) | The full eight-phase operational prompt |
 | [BBIM MVP v1.0.0](methodology/BBIM-MVP.md) | A compact, research-oriented formulation with explicit evidence and transfer controls |
+| [BBIM Capability v1.0.0](methodology/BBIM-Capability.md) | Experimental capability-first formulation for discovering new things worth doing |
+| [The Two-Way Frontier](TWO-WAY-FRONTIER.md) | Problem-first and capability-first inquiry linked by Scope and Reframe |
+| [AI reasoning and intellectual progression](AI-REASONING.md) | Exploratory research proposition on cumulative and reflective AI-assisted inquiry |
+| [Invention generation](INVENTION-GENERATION.md) | Research and commercial hypothesis concerning a continuous source of candidate inventions |
 | [Methodological evolution](METHODOLOGICAL-EVOLUTION.md) | How the method changed between the formulations in this repository |
 | [The book](BOOK.md) | *BBIM: The Building Bridges Innovation Methodology: A Cross-Domain System for Delivering Breakthrough Results* |
 | [Historical examples](HISTORICAL-EXAMPLES.md) | 24 numbered entries and six unnamed cases of cross-domain transfer, drawn from the book |
@@ -34,7 +48,7 @@ This repository contains two prompt formulations of the method, a record of its 
 | [Research proposition](RESEARCH-PROPOSITION.md) | A testable agenda for AI-assisted cross-domain exploration |
 | [Licensing](LICENSE.md) | Rights by material |
 
-A third formulation, **BBIM Full**, exists but is withheld pending a licensing decision. Its absence is intentional.
+A further formulation, **BBIM Full**, exists but is withheld pending a licensing decision. Its absence is intentional.
 
 ## Case studies
 
@@ -62,11 +76,11 @@ Drawing on bridge construction, figure skating, railways, electricity grids and 
 
 ## Using the prompts
 
-1. Open [Original BBIM](methodology/BBIM-Original.md) or [BBIM MVP](methodology/BBIM-MVP.md).
-2. Paste the prompt into a capable language model, followed by your problem, constraints and any comparators.
+1. For a target problem, open [Original BBIM](methodology/BBIM-Original.md) or [BBIM MVP](methodology/BBIM-MVP.md). To explore worthwhile activities from a capability or portfolio of capabilities, open [BBIM Capability](methodology/BBIM-Capability.md).
+2. Paste the chosen prompt into a capable language model, followed by your problem or capability, constraints and any comparators.
 3. Work through the phases in order. Treat each output as material for your own judgement, and validate any transferred mechanism in the target domain before relying on it.
 
-The prompts can also be followed manually, without AI.
+The prompts can also be followed manually, without AI. The phase descriptions below summarise the problem-first backbone; Capability adapts it for opportunity discovery.
 
 ## The eight phases
 
@@ -93,24 +107,25 @@ BBIM provides a structured process for innovation while leaving the destination 
 
 This is an early public research portfolio.
 
-- **Prompts:** the full texts of Original BBIM and BBIM MVP are available for inspection.
+- **Prompts:** the full texts of Original BBIM v1.0.0, BBIM MVP v1.0.0 and experimental BBIM Capability v1.0.0 are available for inspection. Capability does not yet have a completed worked research record in this release.
 - **Historical examples:** they illustrate the conceptual foundations of the method. Their specific causal claims have not been independently audited in this repository.
 - **AEROSHARD:** two complete conceptual cycles were run with Original BBIM, and a third is proposed. The 49-page record is a consolidated account of that work; it is not a verbatim transcript.
 - **Space Elevator:** two complete conceptual cycles were run with BBIM MVP, progressing from balanced-growth construction to useful partial orbital infrastructure. The 41-page research record includes reproducible analytical models, proposed architectures and a research programme. Engineering and operational validation remain outstanding.
 
-Outstanding: independent engineering validation of either case study, and controlled comparison of BBIM against other methods. No benchmark result or superiority over other methods is claimed.
+Outstanding: independent engineering validation of either case study, a worked capability-first investigation, documentary investigation of AI reasoning and candidate inventions, and controlled comparison of BBIM against other methods. The larger experiments are opportunities for collaboration, not prerequisites for exploratory publication. No benchmark result or superiority over other methods is claimed.
 
 ## Citation
 
-The Original BBIM and BBIM MVP public prompts (v1.0.0) are archived on Zenodo: [DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). This DOI identifies the two prompt formulations, not the entire repository, the research case studies or the book.
+The Original BBIM and BBIM MVP public prompts (v1.0.0) are archived on Zenodo: [DOI 10.5281/zenodo.25425206](https://doi.org/10.5281/zenodo.25425206). This DOI identifies those two prompt formulations, not BBIM Capability, the entire repository, the research case studies or the book.
 
-Cite the public prompt release using [CITATION.cff](CITATION.cff) (GitHub's **Cite this repository** button generates APA and BibTeX). For the underlying book, see [BOOK.md](BOOK.md).
+Cite Original and MVP using [CITATION.cff](CITATION.cff) (GitHub's **Cite this repository** button generates APA and BibTeX). For Capability, cite Maurizio Morabito, *Bridge-Building Innovation Copilot (BBIM Capability)*, v1.0.0, December 2026, [versioned prompt text](methodology/BBIM-Capability.md); include the Git commit or release tag used. No separate DOI is assigned here. For the underlying book, see [BOOK.md](BOOK.md).
 
 ## Licence
 
 The following licensing terms apply upon authorised public release:
 
 - **Original BBIM and BBIM MVP:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **BBIM Capability:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 - **Research case studies:** CC BY 4.0 to the extent that publication and licensing rights permit, subject to explicit approval by the rights holder.
 - **BBIM Full:** retained privately pending a licensing decision.
 - **Published book and third-party material:** existing rights remain unchanged.
